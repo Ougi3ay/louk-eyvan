@@ -1,0 +1,12 @@
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment secrets (keep *.example tracked)
+.env
+.env.*
+!.env.example
