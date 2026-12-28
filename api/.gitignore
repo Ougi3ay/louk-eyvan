@@ -1,0 +1,26 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Tooling & test caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+
+# Runtime data (keep committed seed files)
+data/*
+!data/seed/
+!data/seed/**
+
+# Secret Enviroment
+.env
+.env.*
+!.env.example
